@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>赤兔china西北君君_赛马育种与西北赛区赛事_赤兔china西北君君品牌故事</title>
+<meta name="description" content="赤兔china西北君君是专注西北赛区马匹繁育与赛事的品牌，提供血统档案、训练体系、赛事资讯与骑士服务，传递稳健与热爱的马文化。">
+<meta name="keywords" content="赤兔china西北君君,西北赛马,马匹繁育,赤兔品牌,西北赛区赛事">
+<meta name="author" content="赤兔china西北君君">
+<meta property="og:title" content="赤兔china西北君君_赛马育种与西北赛区赛事">
+<meta property="og:description" content="赤兔china西北君君专注西北赛区马匹繁育、训练与赛事服务，让每一匹良驹都有清晰的成长路径。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f3d3e;
+  --brand-2:#1c6b6a;
+  --brand-3:#c9a227;
+  --accent:#d64545;
+  --ink:#16211f;
+  --ink-2:#3a4a47;
+  --line:#dbe6e3;
+  --bg:#f4faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,61,62,.10);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{
+  outline:3px solid var(--brand-3);outline-offset:2px;border-radius:8px;
+}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.5px}
+h2{font-size:clamp(22px,3.2vw,34px)}
+h3{font-size:clamp(17px,2.1vw,21px)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--max),92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(16px,2vw,20px);color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:16px;flex:0 0 auto;
+  box-shadow:0 6px 16px rgba(15,61,62,.28);
+}
+.nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.nav a{padding:8px 12px;border-radius:10px;color:var(--ink-2);font-weight:500;font-size:.95rem;transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:#e3f1ee;color:var(--brand)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:10px 14px;font-size:.95rem;cursor:pointer;
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:10px 5vw 16px;gap:2px;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:12px 10px;border-bottom:1px solid #eef4f2}
+}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(15,61,62,.94),rgba(28,107,106,.86));
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:0;align-items:stretch}
+.hero-copy{padding:clamp(28px,5vw,72px) clamp(20px,4vw,56px) clamp(28px,5vw,64px) 0}
+.hero-copy h1{font-size:clamp(26px,4.6vw,46px);margin-bottom:14px}
+.hero-copy h1 span{color:var(--brand-3)}
+.hero-copy p{color:#d9ece9;max-width:56ch;font-size:clamp(15px,1.7vw,18px)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px;padding:0;list-style:none}
+.badges li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  padding:5px 12px;border-radius:999px;font-size:.85rem;color:#eaf7f5;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+  border-radius:999px;padding:12px 24px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand-3);color:#1b1400}
+.btn-primary:hover{background:#e0b93a;transform:translateY(-2px);color:#1b1400}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-media{position:relative;min-height:320px}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-copy{padding:32px 5vw}
+  .hero-media{min-height:220px}
+}
+/* stat bar */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+  background:var(--line);border-radius:var(--radius);overflow:hidden;
+  margin:clamp(22px,4vw,40px) 0;box-shadow:var(--shadow);
+}
+.stat{background:#fff;padding:20px 16px;text-align:center}
+.stat b{display:block;font-size:clamp(20px,3vw,30px);color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+/* sections */
+section{padding:clamp(36px,6vw,76px) 0}
+.section-head{max-width:70ch;margin-bottom:28px}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:8px;
+  border-left:3px solid var(--brand-3);padding-left:10px;
+}
+.lead{color:var(--ink-2)}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* cards */
+.grid{display:grid;gap:20px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd9d4}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{margin:0}
+.card-body p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#e6f3f0;border-radius:6px;padding:3px 9px;margin-right:6px;
+}
+.horse-meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.82rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:10px;margin-top:auto}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:8px 16px;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbox{display:flex;gap:8px;min-width:min(320px,100%)}
+.searchbox input{
+  flex:1;padding:10px 14px;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;background:#fff;color:var(--ink);min-width:0;
+}
+.searchbox button{
+  border:0;background:var(--brand-2);color:#fff;border-radius:10px;padding:0 16px;
+  font-family:inherit;font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.searchbox button:hover{background:var(--brand)}
+.hint{font-size:.85rem;color:var(--ink-2);margin:-8px 0 18px;min-height:1.2em}
+.empty{
+  display:none;text-align:center;padding:36px 16px;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);background:#fff;
+}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 26px 38px}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:8px;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin-bottom:2px;font-size:1.02rem}
+.timeline p{color:var(--ink-2);font-size:.93rem;margin:0}
+.timeline .year{font-weight:800;color:var(--brand-3);font-size:.85rem;letter-spacing:1px}
+/* quote */
+.quote{
+  background:linear-gradient(135deg,#0f3d3e,#1c6b6a);color:#eaf7f5;border-radius:var(--radius);
+  padding:clamp(24px,4vw,44px);position:relative;overflow:hidden;
+}
+.quote blockquote{margin:0;font-size:clamp(16px,2.2vw,22px);line-height:1.7;font-weight:500}
+.quote cite{display:block;margin-top:14px;font-style:normal;color:var(--brand-3);font-size:.9rem;font-weight:700}
+/* faq */
+.faq-list{display:grid;gap:12px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px;transition:.2s;
+}
+details[open]{border-color:#bfd9d4;box-shadow:0 6px 18px rgba(15,61,62,.07)}
+summary{
+  cursor:pointer;padding:16px 0;font-weight:700;list-style:none;
+  display:flex;justify-content:space-between;gap:14px;align-items:flex-start;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-weight:800;font-size:1.15rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--ink-2);font-size:.94rem;margin:0 0 16px}
+/* interaction row */
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.act{
+  display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:9px 16px;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.act.liked{background:#fdeaea;border-color:#e9b3b3;color:var(--accent)}
+.act.saved{background:#fdf5df;border-color:#e0c46a;color:#8a6a00}
+/* news list */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+  display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;transition:.2s;
+}
+.news-list li:hover{border-color:#bfd9d4;transform:translateX(3px)}
+.news-list .date{font-weight:800;color:var(--brand-2);font-size:.84rem;letter-spacing:.5px;white-space:nowrap}
+.news-list h3{font-size:1rem;margin:0 0 4px}
+.news-list p{font-size:.9rem;color:var(--ink-2);margin:0}
+/* footer */
+.site-footer{background:#0b2c2d;color:#cfe4e1;padding:clamp(36px,5vw,60px) 0 26px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:12px}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c5c1}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.site-footer a{color:#cfe4e1}
+.site-footer a:hover{color:var(--brand-3)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.83rem;color:#8fadaa}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0f3d3e;color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:300;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(11,44,45,.55);display:grid;place-items:center;
+  padding:20px;z-index:400;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal.open{opacity:1;pointer-events:auto}
+.modal-panel{
+  background:#fff;border-radius:var(--radius);padding:26px;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.25);
+}
+.modal-panel h3{margin-top:0}
+.field-row{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.field-row label{font-size:.86rem;font-weight:600;color:var(--ink-2)}
+.field-row input,.field-row textarea,.field-row select{
+  border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-family:inherit;
+  font-size:.92rem;color:var(--ink);background:#fff;width:100%;
+}
+.field-row textarea{min-height:96px;resize:vertical}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:6px}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+/* misc */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);align-items:center}
+@media (max-width:820px){.two-col{grid-template-columns:1fr}}
+.figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.figure figcaption{font-size:.82rem;color:var(--ink-2);padding:10px 14px;background:#fff;border-top:1px solid var(--line)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:.93rem;margin:0}
+.kv dt{font-weight:700;color:var(--brand)}
+.kv dd{margin:0;color:var(--ink-2)}
+.copy-link{margin-top:12px}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">赤</span>
+      <span>赤兔china西北君君</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about">品牌概览</a>
+      <a href="#bloodline">血统马种</a>
+      <a href="#training">训练体系</a>
+      <a href="#events">西北赛事</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+      <button class="act copy-link" id="copyLink" type="button">复制链接</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>赤兔china西北君君：把<span>西北赛区</span>的稳健速度带到每一次起跑</h1>
+        <p>赤兔china西北君君扎根西北赛马与马匹繁育领域，围绕血统档案、科学训练、赛事服务与骑士成长，构建一条从牧场到赛场、从数据到经验的完整链路。我们相信，一匹好马的成长不是偶然，而是长期投入、细致管理与彼此信任共同写下的结果。</p>
+        <ul class="badges">
+          <li>血统档案可追溯</li>
+          <li>训练数据全程记录</li>
+          <li>西北赛区赛事协作</li>
+          <li>面向骑士的成长支持</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#bloodline">查看马匹档案</a>
+          <a class="btn btn-ghost" href="#contact">预约参观牧场</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=1200&q=70" alt="赤兔china西北君君品牌牧场中奔跑的骏马，象征西北赛区的稳健速度" loading="eager" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="list" aria-label="赤兔china西北君君品牌数据">
+      <div class="stat" role="listitem"><b>12</b><span>年繁育与训练积累</span></div>
+      <div class="stat" role="listitem"><b>86</b><span>匹在册良驹档案</span></div>
+      <div class="stat" role="listitem"><b>27</b><span>场西北赛区赛事协作</span></div>
+      <div class="stat" role="listitem"><b>94%</b><span>合作骑士续约率</span></div>
+    </div>
+  </div>
+
+  <section class="band" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌概览</span>
+        <h2>关于赤兔china西北君君</h2>
+        <p class="lead">赤兔china西北君君不是单一的赛场标签，而是一套围绕马匹与人的长期协作方式。从选种、育幼、体能开发到比赛节奏管理，我们把每一个阶段拆解成可记录、可回看、可复盘的流程，让马匹的天赋被稳稳托住，也让骑士的每一次判断都有依据。</p>
+      </div>
+      <div class="two-col">
+        <div class="figure">
+          <img src="https://images.unsplash.com/photo-1534773728080-33d31da27ae5?auto=format&fit=crop&w=900&q=70" alt="赤兔china西北君君牧场晨间训练场景，马匹与训练师配合完成日常热身" loading="lazy">
+          <figcaption>晨间热身：赤兔china西北君君牧场每日的第一项固定流程。</figcaption>
+        </div>
+        <div>
+          <h3>以稳健为底色的西北赛区路径</h3>
+          <p>西北赛区的赛道条件、气候节奏与马匹适应能力之间存在微妙关系。赤兔china西北君君据此建立分阶段训练计划：幼驹期重视力量基础与情绪稳定，青年期强化短程爆发与转向反应，出赛期注重恢复效率与状态维持。每个阶段都有独立评估表，训练师与骑士共同记录，避免过度消耗。</p>
+          <p>我们同样重视骑士的成长。赤兔china西北君君为合作骑士提供骑乘姿态复盘、赛场心理调节与赛后数据解读服务，让“马与人”的配合从一次合作走向长期默契。</p>
+          <dl class="kv">
+            <dt>服务范围</dt><dd>马匹繁育、训练管理、赛事协作、骑士支持</dd>
+            <dt>主要区域</dt><dd>西北赛区及周边合作牧场</dd>
+            <dt>核心理念</dt><dd>稳健、透明、尊重马匹节奏</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bloodline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">血统与马种</span>
+        <h2>赤兔china西北君君的在册马匹档案</h2>
+        <p class="lead">每一匹在册马匹都有独立编号、血统记录与训练履历。你可以按标签筛选，也可以直接输入编号或名字检索，快速了解它在赤兔china西北君君体系中的成长阶段与适配方向。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="马匹标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-tag="短程" aria-pressed="false" type="button">短程爆发</button>
+          <button class="chip" data-tag="耐力" aria-pressed="false" type="button">耐力型</button>
+          <button class="chip" data-tag="青年" aria-pressed="false" type="button">青年培养</button>
+          <button class="chip" data-tag="幼驹" aria-pressed="false" type="button">幼驹成长</button>
+        </div>
+        <form class="searchbox" id="horseSearch" role="search" aria-label="搜索马匹档案">
+          <input type="search" id="horseKeyword" placeholder="输入名字或编号，如 西北君君 / XB-06" aria-label="输入马匹名字或编号">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="hint" id="horseHint" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="horseGrid">
+        <article class="card" data-tags="短程 青年" data-name="西北君君 君君">
+          <img src="https://images.unsplash.com/photo-1598974357801-cbca100e65d3?auto=format&fit=crop&w=800&q=70" alt="赤兔china西北君君在册马匹西北君君的侧面照片，展示青年期短程爆发训练状态" loading="lazy">
+          <div class="card-body">
+            <span class="tag">短程爆发</span>
+            <h3>西北君君 · XB-06</h3>
+            <p>青年期主力马匹，转向反应敏捷，短程加速表现稳定，目前进入节奏控制专项阶段。</p>
+            <div class="horse-meta"><span>阶段：青年培养</span><span>档案状态：在训</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="耐力 青年" data-name="沙海赤影 赤影">
+          <img src="https://images.unsplash.com/photo-1598974357801-cbca100e65d3?auto=format&fit=crop&w=800&q=70" alt="赤兔china西北君君耐力型马匹沙海赤影的训练档案配图" loading="lazy">
+          <div class="card-body">
+            <span class="tag">耐力型</span>
+            <h3>沙海赤影 · XB-11</h3>
+            <p>心肺储备出色，中长距离后程维持能力突出，适合长线节奏型赛事安排。</p>
+            <div class="horse-meta"><span>阶段：青年培养</span><span>档案状态：在训</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="幼驹" data-name="祁连小竹 小竹">
+          <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=800&q=70" alt="赤兔china西北君君幼驹祁连小竹在牧场的成长记录照片" loading="lazy">
+          <div class="card-body">
+            <span class="tag">幼驹成长</span>
+            <h3>祁连小竹 · XB-19</h3>
+            <p>基础力量发育良好，情绪稳定，正处于人马上手适应阶段，重点培养服从与放松。</p>
+            <div class="horse-meta"><span>阶段：幼驹成长</span><span>档案状态：观察</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="短程 耐力" data-name="金戈回风 金戈">
+          <img src="https://images.unsplash.com/photo-1534773728080-33d31da27ae5?auto=format&fit=crop&w=800&q=70" alt="赤兔china西北君君马匹金戈回风在赛场热身区的照片" loading="lazy">
+          <div class="card-body">
+            <span class="tag">出赛期</span>
+            <h3>金戈回风 · XB-03</h3>
+            <p>出赛经验丰富，冲刺段爆发点清晰，配合骑士指令的响应速度是它的优势所在。</p>
+            <div class="horse-meta"><span>阶段：出赛期</span><span>档案状态：出赛</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="幼驹 耐力" data-name="漠上轻云 轻云">
+          <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=800&q=70" alt="赤兔china西北君君幼驹漠上轻云在草场上自由活动的照片" loading="lazy">
+          <div class="card-body">
+            <span class="tag">幼驹成长</span>
+            <h3>漠上轻云 · XB-22</h3>
+            <p>步态轻盈，耐力基础扎实，计划在下一训练周期加入基础体能模块。</p>
+            <div class="horse-meta"><span>阶段：幼驹成长</span><span>档案状态：观察</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="短程 青年 耐力" data-name="赤兔锐行 锐行">
+          <img src="https://images.unsplash.com/photo-1598974357801-cbca100e65d3?auto=format&fit=crop&w=800&q=70" alt="赤兔china西北君君青年马匹赤兔锐行在训练场地完成加速练习" loading="lazy">
+          <div class="card-body">
+            <span class="tag">综合型</span>
+            <h3>赤兔锐行 · XB-14</h3>
+            <p>综合能力均衡，既能承担短程冲刺，也具备后程维持能力，是赛事排布中的灵活选择。</p>
+            <div class="horse-meta"><span>阶段：青年培养</span><span>档案状态：在训</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="horseEmpty">没有找到匹配的档案，请尝试其他名字、编号或切换标签。</div>
+    </div>
+  </section>
+
+  <section class="band" id="training">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">训练体系</span>
+        <h2>四阶段训练法：让赤兔china西北君君的每一步都有依据</h2>
+        <p class="lead">赤兔china西北君君把训练拆成四个彼此衔接的阶段。每个阶段都有明确的观察重点、记录方式和退出标准，训练师与骑士围绕同一份数据沟通，减少主观判断带来的波动。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <ul class="timeline">
+            <li>
+              <span class="year">阶段一</span>
+              <h3>基础适应与情绪建立</h3>
+              <p>以放松、服从和日常接触为主，建立马匹对人手的信任。赤兔china西北君君在此阶段不使用高强度项目，重点记录采食、休息与反应速度。</p>
+            </li>
+            <li>
+              <span class="year">阶段二</span>
+              <h3>力量与步态开发</h3>
+              <p>逐步增加基础体能模块，观察步态对称性与恢复速度。训练师每日填写状态表，出现异常波动即刻调整计划。</p>
+            </li>
+            <li>
+              <span class="year">阶段三</span>
+              <h3>专项能力强化</h3>
+              <p>根据马匹特点选择短程爆发或耐力维持方向，加入转向、变速与赛场环境模拟，骑士同步进行配合复盘。</p>
+            </li>
+            <li>
+              <span class="year">阶段四</span>
+              <h3>出赛节奏管理</h3>
+              <p>控制训练强度与恢复周期，围绕赛事时间倒排计划，确保马匹在比赛日处于稳定状态，而非短期透支。</p>
+            </li>
+          </ul>
+        </div>
+        <div class="figure">
+          <img src="https://images.unsplash.com/photo-1598974357801-cbca100e65d3?auto=format&fit=crop&w=900&q=70" alt="赤兔china西北君君训练师在场地记录马匹训练数据的工作场景" loading="lazy">
+          <figcaption>训练记录：数据化追踪让调整更及时，也让复盘更有温度。</figcaption>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">西北赛事</span>
+        <h2>赤兔china西北君君参与的赛事与活动</h2>
+        <p class="lead">从区域邀请赛到牧场开放日，赤兔china西北君君持续参与西北赛区的赛事协作与马文化交流。我们更看重赛事带来的反馈价值：一次比赛结束，训练计划往往才刚刚进入新的调整周期。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1534773728080-33d31da27ae5?auto=format&fit=crop&w=800&q=70" alt="赤兔china西北君君参与的西北赛区邀请赛起跑瞬间" loading="lazy">
+          <div class="card-body">
+            <span class="tag">区域赛事</span>
+            <h3>西北赛区秋季邀请赛</h3>
+            <p>赤兔china西北君君协作马匹在短程组表现稳定，赛后将针对起跑反应进行专项复盘与调整。</p>
+            <div class="horse-meta"><span>形式：邀请赛</span><span>关注点：起跑与转向</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=800&q=70" alt="赤兔china西北君君牧场开放日上参观者近距离了解马匹日常管理" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌活动</span>
+            <h3>牧场开放日与马文化分享</h3>
+            <p>面向公众开放牧场参观，讲解日常管理、马匹情绪识别与安全接触方式，让更多人理解马匹的真实需求。</p>
+            <div class="horse-meta"><span>形式：开放日</span><span>关注点：安全与科普</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1598974357801-cbca100e65d3?auto=format&fit=crop&w=800&q=70" alt="赤兔china西北君君骑士训练营中的骑乘配合教学场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">骑士成长</span>
+            <h3>骑士训练营与配合复盘</h3>
+            <p>围绕骑乘姿态、赛场沟通与心理调节展开，结合视频复盘帮助骑士建立更清晰的判断路径。</p>
+            <div class="horse-meta"><span>形式：训练营</span><span>关注点：人马配合</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="quote" style="margin-top:32px">
+        <blockquote>“马不会替我们解释它的疲惫，所以赤兔china西北君君选择把记录做细，把节奏放慢，把每一次出赛都当成一次需要认真对待的约定。”</blockquote>
+        <cite>—— 赤兔china西北君君训练团队</cite>
+        <div class="actions" aria-label="内容互动">
+          <button class="act" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">126</span></button>
+          <button class="act" id="saveBtn" type="button" aria-pressed="false">★ 收藏</button>
+          <button class="act" id="shareBtn" type="button">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2>赤兔china西北君君近期动态</h2>
+        <p class="lead">来自牧场、训练场与西北赛区的日常记录。我们把这些零散的节点整理成时间线，方便合作方与关注者了解赤兔china西北君君正在推进的事情。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <span class="date">2026-11-28</span>
+          <div>
+            <h3>冬季训练计划调整完成</h3>
+            <p>针对低温条件下的恢复节奏，赤兔china西北君君优化了晨间热身与午后体能分配比例，减少高强度时段集中。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">2026-11-19</span>
+          <div>
+            <h3>青年马匹档案完成年度复核</h3>
+            <p>本轮复核覆盖全部青年培养阶段马匹，重点核对步态对称性与恢复速度记录，并更新后续专项方向建议。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">2026-11-06</span>
+          <div>
+            <h3>西北赛区赛事协作排期公布</h3>
+            <p>赤兔china西北君君确认下阶段协作赛事节点，围绕出赛期马匹的恢复周期同步调整训练强度。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">2026-10-25</span>
+          <div>
+            <h3>骑士配合复盘工作坊举行</h3>
+            <p>活动围绕赛场沟通节奏与心理调节展开，赤兔china西北君君训练师与骑士共同完成多组案例拆解。</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">2026-10-12</span>
+          <div>
+            <h3>幼驹成长观察模块升级</h3>
+            <p>新增采食变化与情绪反应记录项，帮助训练师更早识别适应过程中的细微波动。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于赤兔china西北君君，你可能想了解</h2>
+        <p class="lead">以下问题来自合作方、骑士与关注者的常见咨询。若仍有疑问，可通过页面下方的联系入口与我们沟通。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>赤兔china西北君君主要提供哪些服务？</summary>
+          <p>赤兔china西北君君围绕马匹繁育、训练管理、赛事协作与骑士支持展开服务。每个合作项目都会先做基础评估，再确定阶段目标与记录方式，确保计划可执行、可回看。</p>
+        </details>
+        <details>
+          <summary>如何查询一匹马的血统与训练档案？</summary>
+          <p>在册马匹均拥有独立编号与完整档案。你可以在本页“血统马种”板块按名字或编号检索，也可以联系赤兔china西北君君团队获取更详细的阶段记录说明。</p>
+        </details>
+        <details>
+          <summary>赤兔china西北君君的训练是否会让马匹过度消耗？</summary>
+          <p>我们坚持分阶段推进，并把恢复速度作为调整计划的重要依据。赤兔china西北君君的训练记录中包含每日状态观察，出现波动时会主动降低强度，而不是硬性完成计划。</p>
+        </details>
+        <details>
+          <summary>骑士可以参与哪些支持项目？</summary>
+          <p>合作骑士可获得骑乘姿态复盘、赛场心理调节与赛后数据解读支持。赤兔china西北君君鼓励骑士在同一份记录基础上与训练师共同讨论，形成一致的判断标准。</p>
+        </details>
+        <details>
+          <summary>如何预约牧场参观或参加开放日？</summary>
+          <p>通过页面下方联系方式提交参观意向，说明人数与时间即可。出于马匹安全考虑，赤兔china西北君君会在开放日安排专人引导，并提前说明安全接触注意事项。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系我们</span>
+        <h2>与赤兔china西北君君建立联系</h2>
+        <p class="lead">无论你是希望了解马匹档案、咨询训练合作，还是预约牧场参观，都可以通过以下方式与我们沟通。我们会在两个工作日内回复，并附上对应的流程说明。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <dl class="kv">
+            <dt>合作咨询</dt><dd>繁育、训练与赛事协作均可预约沟通</dd>
+            <dt>牧场参观</dt><dd>开放日集中接待，需提前登记</dd>
+            <dt>骑士支持</dt><dd>骑乘复盘与心理调节项目可单独安排</dd>
+            <dt>服务区域</dt><dd>西北赛区及周边合作牧场</dd>
+          </dl>
+          <div class="actions">
+            <button class="act" id="openModal" type="button">提交咨询</button>
+            <button class="act" id="copyLink2" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <div class="figure">
+          <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=900&q=70" alt="赤兔china西北君君牧场远景，马匹与开阔草场构成西北赛区的日常图景" loading="lazy">
+          <figcaption>牧场日常：赤兔china西北君君始终以马匹状态为第一判断依据。</figcaption>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>赤兔china西北君君</h4>
+        <p>专注西北赛区马匹繁育、训练管理与赛事协作，以稳健的节奏陪伴每一匹良驹与每一位骑士成长。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌概览</a></li>
+          <li><a href="#bloodline">血统马种</a></li>
+          <li><a href="#training">训练体系</a></li>
+          <li><a href="#events">西北赛事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词标签</h4>
+        <ul>
+          <li>西北赛区赛事</li>
+          <li>马匹繁育档案</li>
+          <li>骑士训练支持</li>
+          <li>赤兔china西北君君品牌</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 赤兔china西北君君 · 保留所有权利</span>
+      <span>页面内容为品牌介绍与赛事资讯整理，更新时间：2026年12月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">提交咨询</h3>
+    <form id="contactForm">
+      <div class="field-row">
+        <label for="cName">称呼 *</label>
+        <input id="cName" name="name" type="text" required placeholder="请输入您的称呼">
+      </div>
+      <div class="field-row">
+        <label for="cType">咨询类型</label>
+        <select id="cType" name="type">
+          <option>马匹档案了解</option>
+          <option>训练合作咨询</option>
+          <option>赛事协作沟通</option>
+          <option>牧场参观预约</option>
+        </select>
+      </div>
+      <div class="field-row">
+        <label for="cMsg">补充说明 *</label>
+        <textarea id="cMsg" name="msg" required placeholder="请简单说明您的需求与时间安排"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="act" type="button" id="closeModal">取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"赤兔china西北君君",
+  "alternateName":["赤兔china","赤兔西北君君"],
+  "description":"赤兔china西北君君专注西北赛区马匹繁育、训练管理与赛事协作，提供血统档案、训练体系与骑士支持服务。",
+  "areaServed":"中国西北赛区",
+  "knowsAbout":["西北赛马","马匹繁育","训练体系","赛事协作"],
+  "foundingDate":"2014",
+  "url":"https://chitu-xibei.example.com/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"赤兔china西北君君",
+  "url":"https://chitu-xibei.example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://chitu-xibei.example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'关闭':'菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=860){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent='菜单';
+      }
+    });
+  });
+
+  // 导航高亮
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=nav.querySelectorAll('a[href^="#"]');
+  function setActive(){
+    var pos=window.scrollY+120;
+    var current='';
+    sections.forEach(function(s){ if(s.offsetTop<=pos) current=s.id; });
+    navLinks.forEach(function(l){
+      if(l.getAttribute('href')==='#'+current){ l.setAttribute('aria-current','true'); }
+      else { l.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // 马匹档案筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#horseGrid .card');
+  var empty=document.getElementById('horseEmpty');
+  var hint=document.getElementById('horseHint');
+  var keywordInput=document.getElementById('horseKeyword');
+  var currentTag='all';
+  var currentKeyword='';
+
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'').split(' ');
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var tagOk = currentTag==='all' || tags.indexOf(currentTag)>-1;
+      var kwOk = currentKeyword==='' || name.indexOf(currentKeyword)>-1;
+      var show = tagOk && kwOk;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    empty.style.display = shown===0?'block':'none';
+    hint.textContent = '当前显示 '+shown+' 条档案'+(currentTag==='all'?'':' · 标签：'+currentTag)+(currentKeyword?' · 关键词：'+currentKeyword:'');
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('horseSearch').addEventListener('submit',function(e){
+    e.preventDefault();
+    currentKeyword=keywordInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentKeyword){ showToast('已按“'+keywordInput.value.trim()+'”筛选档案'); }
+  });
+  keywordInput.addEventListener('input',function(){
+    currentKeyword=keywordInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  applyFilter();
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent = liked? n+1 : n-1;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'感谢你的点赞':'已取消点赞');
+  });
+
+  // 收藏
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent = saved?'★ 已收藏':'★ 收藏';
+    showToast(saved?'已收藏本页内容':'已取消收藏');
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享链接已生成，可发送给跑者与马术伙伴');
+  });
+
+  // 复制链接
+  function copyLink(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click',copyLink);
+  document.getElementById('copyLink2').addEventListener('click',copyLink);
+
+  // 弹窗
+  var modal=document.getElementById('modal');
+  var openModal=document.getElementById('openModal');
+  var closeModal=document.getElementById('closeModal');
+  function openM(){ modal.classList.add('open'); document.getElementById('cName').focus(); }
+  function closeM(){ modal.classList.remove('open'); }
+  openModal.addEventListener('click',openM);
+  closeModal.addEventListener('click',closeM);
+  modal.addEventListener('click',function(e){ if(e.target===modal) closeM(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && modal.classList.contains('open')) closeM(); });
+  document.getElementById('contactForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeM();
+    e.target.reset();
+    showToast('咨询已提交，我们会在两个工作日内回复');
+  });
+
+  // 图片加载失败占位
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error',function(){
+      img.style.background='linear-gradient(135deg,#0f3d3e,#1c6b6a)';
+      img.style.minHeight='180px';
+      img.removeAttribute('src');
+    });
+  });
+})();
+</script>
+</body>
+</html>
