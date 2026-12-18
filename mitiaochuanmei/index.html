@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜挑传煤_蜜挑传煤内容平台_蜜挑传煤品牌资讯</title>
+<meta name="description" content="蜜挑传煤是专注于内容传播与品牌资讯整合的平台，提供蜜挑传煤精选内容、行业观察、创作故事与服务方案，助力品牌高效传播。">
+<meta name="keywords" content="蜜挑传煤,内容传播,品牌资讯,蜜挑传煤平台">
+<meta name="author" content="蜜挑传煤">
+<meta name="theme-color" content="#cf4f6e">
+<link rel="canonical" href="https://www.mitiaochuanmei.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蜜挑传煤",
+  "url": "https://www.mitiaochuanmei.com/",
+  "description": "蜜挑传煤是专注内容传播与品牌资讯整合的平台。",
+  "logo": "https://www.mitiaochuanmei.com/logo.png",
+  "sameAs": ["https://weibo.com/", "https://www.douyin.com/"]
+}
+</script>
+<style>
+:root{
+  --brand:#cf4f6e;
+  --brand-dark:#a83a56;
+  --brand-soft:#fbeaf0;
+  --accent:#f2a65a;
+  --ink:#2b2733;
+  --ink-2:#5a5566;
+  --line:#e8e2ea;
+  --bg:#fdfbfc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,39,51,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;
+  padding:.7em 1.5em;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-weight:600;font-size:.95rem;
+  cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(207,79,110,.28)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-dark);box-shadow:none}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,251,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.9rem 0;
+}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;
+}
+.logo::before{
+  content:"";width:.7em;height:.7em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.95rem;color:var(--ink-2);font-weight:500;position:relative;padding:.2rem 0;transition:.2s}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;
+  background:var(--brand);transition:width .25s;border-radius:2px;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;cursor:pointer;font-size:1.1rem;color:var(--ink);line-height:1;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#fff4f7 0%,#fdfbfc 45%,#fff8ef 100%);
+  padding:clamp(3rem,7vw,6rem) 0 clamp(2.5rem,5vw,4.5rem);
+}
+.hero::before{
+  content:"";position:absolute;right:-8%;top:-20%;width:44vw;height:44vw;
+  background:radial-gradient(circle,rgba(242,166,90,.22),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;font-weight:800;
+  letter-spacing:.02em;margin-bottom:1.1rem;
+}
+.hero h1 .hl{
+  background:linear-gradient(transparent 60%,rgba(242,166,90,.55) 60%);
+  padding:0 .1em;color:var(--brand-dark);
+}
+.hero p.lead{
+  font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-2);max-width:34em;margin-bottom:1.8rem;
+}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.hero-stat{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;
+  max-width:30rem;
+}
+.hero-stat .n{font-size:1.5rem;font-weight:800;color:var(--brand);display:block;line-height:1.2}
+.hero-stat .t{font-size:.82rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-1rem;bottom:-1rem;background:var(--card);
+  border-radius:14px;padding:.8rem 1.1rem;box-shadow:var(--shadow);
+  font-size:.85rem;border:1px solid var(--line);
+}
+.hero-badge strong{color:var(--brand);font-size:1.1rem;display:block}
+
+/* sections */
+section{padding:clamp(3rem,6vw,5rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2.4rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-soft);padding:.35em 1em;border-radius:999px;
+  margin-bottom:.9rem;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.15rem);font-weight:800;line-height:1.3;margin-bottom:.7rem}
+.sec-head p{color:var(--ink-2);font-size:1rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:.28s;position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f3d3dd}
+.card:focus-within{box-shadow:var(--shadow);border-color:var(--brand)}
+.card .ico{
+  width:3rem;height:3rem;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);font-size:1.4rem;margin-bottom:1rem;
+}
+.card h3{font-size:1.12rem;font-weight:700;margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.94rem}
+
+/* content list w/ filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.45em 1.1em;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.article-list{display:grid;gap:1.2rem}
+.art{
+  display:grid;grid-template-columns:150px 1fr auto;gap:1.3rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:.25s;
+}
+.art:hover{box-shadow:var(--shadow);border-color:#f3d3dd}
+.art img{width:150px;height:100px;object-fit:cover;border-radius:10px}
+.art .meta{font-size:.78rem;color:var(--brand);font-weight:600;letter-spacing:.04em;margin-bottom:.3rem}
+.art h3{font-size:1.05rem;margin-bottom:.35rem}
+.art p{font-size:.9rem;color:var(--ink-2)}
+.like{
+  display:inline-flex;flex-direction:column;align-items:center;gap:.15rem;
+  border:1px solid var(--line);background:var(--bg);border-radius:12px;
+  padding:.5rem .8rem;cursor:pointer;color:var(--ink-2);font-family:inherit;
+  font-size:.8rem;transition:.2s;min-width:3.6rem;
+}
+.like:hover{border-color:var(--brand);color:var(--brand)}
+.like.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.like .ic{font-size:1.05rem;line-height:1}
+.hidden{display:none!important}
+
+/* feature band */
+.band{
+  background:linear-gradient(140deg,#2b2733,#3d3547);
+  color:#f4f1f6;border-radius:24px;padding:clamp(2rem,5vw,3.5rem);
+  position:relative;overflow:hidden;
+}
+.band::after{
+  content:"";position:absolute;right:-6rem;bottom:-6rem;width:20rem;height:20rem;
+  background:radial-gradient(circle,rgba(207,79,110,.45),transparent 70%);border-radius:50%;
+}
+.band h2{color:#fff;font-size:clamp(1.5rem,3vw,2rem);margin-bottom:.8rem}
+.band p{color:#cfc8d6;max-width:40em;margin-bottom:1.6rem}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;position:relative;z-index:1}
+.band-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:1.2rem}
+.band-item .n{font-size:1.6rem;font-weight:800;color:var(--accent);display:block;line-height:1.2}
+.band-item .t{font-size:.85rem;color:#cfc8d6}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:.9rem;font-weight:800}
+.split p{color:var(--ink-2);margin-bottom:.9rem}
+.check{display:grid;gap:.6rem;margin-top:1.2rem}
+.check li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2)}
+.check li::before{
+  content:"✓";color:#fff;background:var(--brand);flex:0 0 auto;
+  width:1.25rem;height:1.25rem;border-radius:50%;font-size:.72rem;
+  display:grid;place-items:center;margin-top:.28rem;font-weight:700;
+}
+
+/* faq */
+.faq{max-width:52rem;margin:0 auto;display:grid;gap:.9rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.1rem 1.3rem;
+  font-size:1rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-family:inherit;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .plus{transition:.3s;color:var(--brand);font-size:1.3rem;line-height:1;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem}
+.faq-a p{padding-bottom:1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:24rem}
+
+/* contact / cta */
+.cta{
+  text-align:center;background:linear-gradient(150deg,#fff4f7,#fff8ef);
+  border-radius:24px;padding:clamp(2.2rem,6vw,4rem);border:1px solid var(--line);
+}
+.cta h2{font-size:clamp(1.6rem,3.2vw,2.2rem);margin-bottom:.8rem}
+.cta p{color:var(--ink-2);max-width:36em;margin:0 auto 1.8rem}
+.cta-actions{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 12px 30px rgba(43,39,51,.3);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{background:#26222e;color:#c8c2d0;padding:3.5rem 0 1.5rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.4rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin-bottom:1rem;letter-spacing:.05em}
+.foot-grid p,.foot-grid li{font-size:.88rem;line-height:2}
+.foot-grid a{color:#c8c2d0;transition:.2s}
+.foot-grid a:hover{color:var(--accent)}
+.foot-logo{font-size:1.3rem;font-weight:800;color:#fff;margin-bottom:.8rem;display:block}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:1.4rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8f899a;
+}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:0 8px 22px rgba(207,79,110,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{max-width:36rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:var(--card);
+    flex-direction:column;align-items:stretch;gap:0;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:22rem}
+  .nav-links a{padding:.9rem 1.4rem;border-bottom:1px solid var(--line)}
+  .nav-links a::after{display:none}
+  .nav-toggle{display:block}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .art{grid-template-columns:96px 1fr;gap:.9rem}
+  .art img{width:96px;height:72px}
+  .art .like{grid-column:1/-1;flex-direction:row;justify-content:center;width:100%}
+  .hero-stat{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .hero-stat .n{font-size:1.2rem}
+  .band-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero{min-height:auto}
+  .art{grid-template-columns:1fr}
+  .art img{width:100%;height:150px}
+  .band-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="蜜挑传煤首页">蜜挑传煤</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav id="navLinks" class="nav-links" aria-label="主导航">
+      <a href="#about">品牌介绍</a>
+      <a href="#services">内容服务</a>
+      <a href="#stories">蜜挑精选</a>
+      <a href="#insight">行业观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">内容传播 · 品牌资讯</span>
+        <h1 id="heroTitle">蜜挑传煤，让每一次<span class="hl">内容传播</span>都被看见</h1>
+        <p class="lead">蜜挑传煤是一个专注内容策划、品牌资讯与传播服务的平台。我们把好内容挑出来，把真实故事传出去，帮助品牌在信息洪流中建立清晰、持久的声音。</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn">了解内容服务</a>
+          <a href="#stories" class="btn btn-ghost">浏览蜜挑精选</a>
+        </div>
+        <div class="hero-stat">
+          <div><span class="n">1,280+</span><span class="t">传播案例</span></div>
+          <div><span class="n">320万</span><span class="t">内容触达人次</span></div>
+          <div><span class="n">96%</span><span class="t">客户续约率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="蜜挑传煤内容策划工作台，笔记本与笔记工具展示传播方案" loading="eager" width="900" height="675">
+        <div class="hero-badge"><strong>蜜挑传煤</strong>好内容，值得被传播</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌介绍</span>
+        <h2 id="aboutTitle">关于蜜挑传煤：挑剔内容，认真传播</h2>
+        <p>蜜挑传煤相信，传播的价值不在于声量有多响，而在于内容是否经得起挑。我们以编辑视角筛选素材，以传播逻辑组织表达，让品牌故事既有温度也有依据。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="ico" aria-hidden="true">🍯</div>
+          <h3>蜜挑：挑剔的眼光</h3>
+          <p>蜜挑传煤建立了一套内容评估标准，从选题、叙事到视觉呈现逐层把关，确保每一条被推荐的内容都有真实的观点和可信的来源，不做空转的表达。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">📣</div>
+          <h3>传煤：持续的火种</h3>
+          <p>传煤意指把火种传递下去。蜜挑传煤不只做一次性曝光，而是通过系列化内容与长期运营，让品牌的表达像火种一样持续扩散、越传越稳。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>稳定的方法</h3>
+          <p>从受众洞察到渠道排布，蜜挑传煤以可复用的流程推进项目：先讲清为什么，再讨论怎么说，最后确认说给谁听，让传播结果可回看、可复盘。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">内容服务</span>
+        <h2 id="servicesTitle">蜜挑传煤的四类核心内容服务</h2>
+        <p>围绕品牌在不同阶段的需求，蜜挑传煤提供从策略到执行的内容组合，把传播拆成可落地的工作。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="ico" aria-hidden="true">✍️</div>
+          <h3>品牌内容策划</h3>
+          <p>梳理品牌主张与受众画像，制定季度内容主题与系列栏目，形成统一而持续的表达框架，让蜜挑传煤的每次输出都指向同一个品牌印象。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>短视频与图文制作</h3>
+          <p>从脚本、拍摄到后期剪辑，蜜挑传煤为品牌打造适配不同平台的短视频与图文素材，强调真实场景与细节叙事，提升内容的可看与可信。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">🌐</div>
+          <h3>多渠道分发运营</h3>
+          <p>依据各平台的内容偏好编排发布节奏，蜜挑传煤协助品牌在社交、资讯与垂类渠道同步发声，并跟踪反馈，持续优化下一轮传播重点。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">📊</div>
+          <h3>传播效果复盘</h3>
+          <p>通过阅读完成度、互动结构与受众反馈等维度形成复盘报告，蜜挑传煤把模糊的传播感受转成可讨论的数据，帮助团队做出下一步判断。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE BAND -->
+  <section aria-labelledby="bandTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <h2 id="bandTitle">蜜挑传煤的传播信条</h2>
+        <p>我们坚持先有内容、后有传播。每一个项目都从理解品牌开始，用可被验证的表达建立信任，而不是靠短期流量换取关注。</p>
+        <div class="band-grid">
+          <div class="band-item"><span class="n">8年</span><span class="t">内容行业积累</span></div>
+          <div class="band-item"><span class="n">42位</span><span class="t">内容创作者协作</span></div>
+          <div class="band-item"><span class="n">15条</span><span class="t">内容评估标准</span></div>
+          <div class="band-item"><span class="n">24小时</span><span class="t">内容初稿响应</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES / FILTER -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">蜜挑精选</span>
+        <h2 id="storiesTitle">蜜挑传煤精选内容</h2>
+        <p>从品牌故事到行业解析，蜜挑传煤为你挑了这些值得一读的内容。使用标签筛选，快速找到你关心的方向。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="内容标签筛选">
+        <button class="chip active" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="品牌" aria-pressed="false">品牌故事</button>
+        <button class="chip" data-tag="方法" aria-pressed="false">传播方法</button>
+        <button class="chip" data-tag="观察" aria-pressed="false">行业观察</button>
+        <button class="chip" data-tag="人物" aria-pressed="false">创作者说</button>
+      </div>
+      <div class="article-list" id="articleList">
+        <article class="art" data-tag="品牌">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=300&q=60" alt="蜜挑传煤品牌内容策划团队围坐讨论传播主题" width="300" height="200" loading="lazy">
+          <div>
+            <div class="meta">品牌故事</div>
+            <h3>一个老品牌的年轻化表达，从一次内容改版开始</h3>
+            <p>蜜挑传煤为一家传统食品品牌重新梳理内容语气，用半年时间把「卖点」翻译成「生活片段」，让更年轻的受众愿意停下来看。</p>
+          </div>
+          <button class="like" data-like aria-label="点赞这篇内容"><span class="ic" aria-hidden="true">♡</span><span class="cnt">128</span></button>
+        </article>
+        <article class="art" data-tag="方法">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=300&q=60" alt="蜜挑传煤内容策划桌上摊开的手写传播方案笔记" width="300" height="200" loading="lazy">
+          <div>
+            <div class="meta">传播方法</div>
+            <h3>先写标题还是先写结构？蜜挑传煤的内容顺序观</h3>
+            <p>标题决定被不被打开，结构决定读不读完。蜜挑传煤建议先把叙事骨架立稳，再打磨第一句话，让流量和信任同时成立。</p>
+          </div>
+          <button class="like" data-like aria-label="点赞这篇内容"><span class="ic" aria-hidden="true">♡</span><span class="cnt">96</span></button>
+        </article>
+        <article class="art" data-tag="观察">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=300&q=60" alt="蜜挑传煤行业观察数据看板，展示内容触达与阅读变化" width="300" height="200" loading="lazy">
+          <div>
+            <div class="meta">行业观察</div>
+            <h3>内容分发进入精耕期，品牌需要更耐心的表达</h3>
+            <p>渠道红利退去之后，蜜挑传煤观察到，能留下来的品牌内容往往更具体、更长期，也更愿意承认自己服务的是一小群人。</p>
+          </div>
+          <button class="like" data-like aria-label="点赞这篇内容"><span class="ic" aria-hidden="true">♡</span><span class="cnt">204</span></button>
+        </article>
+        <article class="art" data-tag="人物">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=300&q=60" alt="蜜挑传煤合作内容创作者的现场工作留影" width="300" height="200" loading="lazy">
+          <div>
+            <div class="meta">创作者说</div>
+            <h3>我们为什么坚持给每一条内容留一个「人」的视角</h3>
+            <p>蜜挑传煤的内容团队分享：与其堆叠形容词，不如写清一个人当下正在经历什么，这种具体感才是传播最稳的底座。</p>
+          </div>
+          <button class="like" data-like aria-label="点赞这篇内容"><span class="ic" aria-hidden="true">♡</span><span class="cnt">157</span></button>
+        </article>
+        <article class="art" data-tag="品牌">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=300&q=60" alt="蜜挑传煤参与策划的线下品牌快闪空间场景" width="300" height="200" loading="lazy">
+          <div>
+            <div class="meta">品牌故事</div>
+            <h3>把线上内容搬进线下空间，一次可被触摸的传播</h3>
+            <p>蜜挑传煤协助品牌把线上栏目做成线下快闪，让原本只存在于屏幕里的故事有气味、有手感，也让传播多了一层记忆点。</p>
+          </div>
+          <button class="like" data-like aria-label="点赞这篇内容"><span class="ic" aria-hidden="true">♡</span><span class="cnt">83</span></button>
+        </article>
+        <article class="art" data-tag="方法">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=300&q=60" alt="蜜挑传煤传播复盘会议，团队讨论数据与内容表现" width="300" height="200" loading="lazy">
+          <div>
+            <div class="meta">传播方法</div>
+            <h3>复盘不是写报告，而是回答三个具体问题</h3>
+            <p>蜜挑传煤的复盘框架只有三问：谁看完了、谁愿意转发、谁记住了。把答案写清，下一轮传播的方向自然就浮现出来。</p>
+          </div>
+          <button class="like" data-like aria-label="点赞这篇内容"><span class="ic" aria-hidden="true">♡</span><span class="cnt">71</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">行业观察</span>
+        <h2 id="insightTitle">内容传播正在变得更慢，也更值得</h2>
+        <p>蜜挑传煤在近两年的项目中反复看到同一个趋势：受众对广告感的容忍度在下降，而对真实细节的兴趣在上升。一个品牌如果能持续讲清一件小事，反而更容易被记住。</p>
+        <p>这让传播工作回到内容本身。我们不再用铺量来解决问题，而是用更清楚的选题、更坦白的态度和更稳定的更新节奏，换取长期的信任积累。</p>
+        <ul class="check">
+          <li>选题前置：先确认跟谁对话，再决定讲什么</li>
+          <li>叙事具体：用场景代替形容词，让内容站得住</li>
+          <li>节奏稳定：以系列化栏目替代零散发布</li>
+          <li>反馈闭环：让每一次数据都回到下一轮选题</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="蜜挑传煤内容团队在开放式办公室讨论行业观察与传播趋势" width="800" height="640" loading="lazy">
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于蜜挑传煤，你可能想问</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜜挑传煤主要服务哪些类型的品牌？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>蜜挑传煤服务消费、生活方式、文化内容等方向的品牌，尤其适合希望建立长期内容资产、而不满足于单次曝光的团队。我们也会根据品牌所处阶段，调整内容节奏和表达方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">从接触到开始合作，通常需要多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>蜜挑传煤一般在首次沟通后三个工作日内给出内容方向建议，确认合作后约一周进入正式策划。若涉及拍摄或线下执行，会依据排期另行沟通时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜜挑传煤如何判断一条内容是否值得传播？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们会从真实度、具体度、可记忆点和受众相关性四个维度评估。简单说，就是问自己：这条内容有没有说出别人说不出的细节，看完之后能不能复述给别人听。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容发布后，蜜挑传煤还会做哪些工作？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>发布只是开始。蜜挑传煤会跟踪阅读与互动表现，整理受众反馈，并在复盘时提出具体优化建议，让下一轮内容更有针对性，而不是重复相同动作。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="contactTitle">和蜜挑传煤聊聊你的内容计划</h2>
+        <p>无论你正在筹备品牌栏目，还是希望重新梳理传播思路，蜜挑传煤都愿意先听你说。留下需求，我们会在一个工作日内回复。</p>
+        <div class="cta-actions">
+          <button class="btn" id="copyMail">复制联系邮箱</button>
+          <a href="#stories" class="btn btn-ghost">先看看精选内容</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-logo">蜜挑传煤</span>
+        <p>挑剔内容，认真传播。蜜挑传煤专注于品牌内容策划与传播服务，让好故事被更多人看见。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#services">内容服务</a></li>
+          <li><a href="#stories">蜜挑精选</a></li>
+          <li><a href="#insight">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#stories">品牌故事</a></li>
+          <li><a href="#stories">传播方法</a></li>
+          <li><a href="#stories">创作者说</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系蜜挑传煤</h4>
+        <ul>
+          <li>邮箱：hello@mitiaochuanmei.com</li>
+          <li>工作时间：周一至周五 9:30–18:30</li>
+          <li>地址：城市内容产业园 3 号楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蜜挑传煤 · 保留所有权利</span>
+      <span>内容传播 · 品牌资讯 · 蜜挑精选</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var arts = document.querySelectorAll('#articleList .art');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var tag = chip.getAttribute('data-tag');
+      arts.forEach(function(a){
+        var show = (tag === 'all' || a.getAttribute('data-tag') === tag);
+        a.classList.toggle('hidden', !show);
+      });
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var ic = btn.querySelector('.ic');
+      var on = btn.classList.toggle('on');
+      var n = parseInt(cnt.textContent, 10);
+      cnt.textContent = on ? n + 1 : n - 1;
+      ic.textContent = on ? '♥' : '♡';
+      btn.setAttribute('aria-label', on ? '取消点赞' : '点赞这篇内容');
+      showToast(on ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制邮箱 */
+  document.getElementById('copyMail').addEventListener('click', function(){
+    var mail = 'hello@mitiaochuanmei.com';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){
+        showToast('邮箱已复制：' + mail);
+      }).catch(function(){
+        showToast('联系邮箱：' + mail);
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = mail;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('邮箱已复制：' + mail); }
+      catch(e){ showToast('联系邮箱：' + mail); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
