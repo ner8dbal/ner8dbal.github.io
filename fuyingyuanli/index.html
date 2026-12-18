@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>福影院理伦片_福影伦理院线片_福影院理影片推荐</title>
+<meta name="description" content="福影院理伦片官方站点，专注伦理题材院线片放映、片单策划、观影沙龙与影评解析，提供福影伦理院线片的排期、购票指南与观影心得。">
+<meta name="keywords" content="福影院理伦片,福影伦理院线片,福影院理影片,伦理院线片">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1c2230;
+  --ink-soft:#3a4356;
+  --paper:#f5f7fb;
+  --card:#ffffff;
+  --brand:#2f5d8a;
+  --brand-deep:#1e4163;
+  --accent:#c2703d;
+  --line:#dfe5ee;
+  --muted:#6b7688;
+  --shadow:0 10px 30px rgba(28,34,48,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;letter-spacing:.5px}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:14px;height:26px;border-radius:3px;
+  background:linear-gradient(160deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav{display:flex;gap:1.2rem;align-items:center}
+.nav a{
+  font-size:.95rem;color:var(--ink-soft);padding:.25rem .1rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);outline:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1e4163 0%,#2f5d8a 55%,#3f7aa8 100%);
+  color:#f2f6fb;
+  padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70vh;
+  background:radial-gradient(circle at 70% 30%,rgba(194,112,61,.42),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.5rem);margin:0 0 1rem}
+.hero p{color:#d7e3f0;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;
+  background:var(--accent);color:#fff;font-weight:600;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);background:#d07c46;outline:none}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.55);color:#f2f6fb}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.32)}
+.hero-figure img{height:100%;object-fit:cover;aspect-ratio:4/3}
+
+/* sections */
+section{padding:3.6rem 0}
+.sec-head{margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.2vw,1.85rem);margin:0 0 .5rem;color:var(--brand-deep)}
+.sec-head p{margin:0;color:var(--muted);max-width:52em}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;margin-bottom:.4rem;
+}
+.alt-bg{background:#eef2f8}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--muted)}
+
+/* cards */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 38px rgba(28,34,48,.14);border-color:#c3d2e4}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--ink)}
+.card-body p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.14rem .6rem;border-radius:999px;
+  background:#e9f0f8;color:var(--brand-deep);font-weight:600;
+}
+.card-actions{margin-top:auto;display:flex;gap:.6rem;align-items:center;padding-top:.6rem}
+.mini{
+  background:#eef3fa;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;transition:all .2s;
+}
+.mini:hover,.mini:focus-visible{background:var(--brand);color:#fff;border-color:var(--brand);outline:none}
+.mini.liked{background:#fbe9df;color:#b4552a;border-color:#efc9b4}
+.mini.saved{background:#e6f2e9;color:#2f7a4b;border-color:#bfe0c8}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar input{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.92rem;background:#fff;color:var(--ink);
+}
+.filter-bar input:focus{outline:2px solid #b8d0e8;border-color:var(--brand)}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.86rem;transition:all .2s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand);color:var(--brand);outline:none}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-note{color:var(--muted);font-size:.92rem;padding:1rem 0}
+
+/* schedule table */
+.schedule{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.schedule th,.schedule td{padding:.85rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+.schedule thead th{background:var(--brand-deep);color:#eaf1f8;font-weight:600}
+.schedule tbody tr:hover{background:#f4f8fc}
+.schedule td time{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:600}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split ul{margin:1rem 0 0;padding-left:1.1rem;color:var(--ink-soft)}
+.split li{margin-bottom:.5rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover,.faq-q:focus-visible{color:var(--brand);outline:none}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* review / newsletter */
+.review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.review p{margin:.4rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+.review .who{font-weight:700;color:var(--brand-deep);font-size:.95rem}
+
+/* footer */
+.site-footer{background:#182338;color:#c3cfde;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#eaf1f8;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#a9bdd4;font-size:.9rem;transition:color .2s}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;outline:none}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & top btn */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#182338;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(30,65,99,.35);opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover,.to-top:focus-visible{background:var(--accent);outline:none}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;flex-direction:column;align-items:flex-start;gap:0;
+    padding:.5rem 1.4rem 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.65rem 0;border-bottom:1px solid #eef2f8}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .review-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .schedule{display:block;overflow-x:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">福影院理伦片</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">关于福影</a>
+      <a href="#films">片单推荐</a>
+      <a href="#schedule">放映排期</a>
+      <a href="#guide">观影指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">FUXIANG CINEMA</span>
+        <h1>福影院理伦片 · 银幕上的人性观察</h1>
+        <p>福影院理伦片以“伦理题材院线片”为核心，长期策划家庭、代际、婚姻与城市生活等议题的放映与讨论。我们相信，克制的镜头语言比喧闹的表达更接近真实，每一部福影伦理院线片都值得被认真观看与诚恳讨论。</p>
+        <div class="hero-actions">
+          <a href="#films" class="btn">查看本期片单</a>
+          <a href="#schedule" class="btn btn-ghost">今日放映排期</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="福影院理伦片放映厅内整齐排列的座椅与柔和灯光">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">关于福影</span>
+        <h2>让伦理题材回到大银幕</h2>
+        <p>福影院理伦片是一个专注伦理叙事院线放映与影迷交流的品牌。我们希望观众买到的不是一次消遣，而是一场关于选择、责任与情感的长时间对话。从选片到映后谈，每一个环节都由策展团队反复推敲。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>120+</strong><span>累计放映场次</span></div>
+        <div class="stat"><strong>46</strong><span>已上架伦理院线片</span></div>
+        <div class="stat"><strong>9</strong><span>城市合作影厅</span></div>
+        <div class="stat"><strong>3.2万</strong><span>年度观影人次</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">片单</span>
+        <h2>本期福影院理伦片推荐</h2>
+        <p>片单按主题分类，支持关键字与标签筛选。你可以搜索影片名、导演或关键词，也可以点击标签快速定位想看的伦理院线片。所有片目均为福影院理影片在映或即将上映的场次。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索影片</label>
+        <input id="searchInput" type="search" placeholder="搜索影片名、导演或关键词…" aria-label="搜索影片">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="家庭">家庭</button>
+        <button class="chip" data-tag="婚姻">婚姻</button>
+        <button class="chip" data-tag="代际">代际</button>
+        <button class="chip" data-tag="城市">城市</button>
+      </div>
+
+      <div class="grid" id="filmGrid">
+        <article class="card" data-tag="家庭" data-title="长夜将明 导演 沈听澜">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="福影院理伦片《长夜将明》中一家人在老屋客厅交谈的场景">
+          <div class="card-body">
+            <span class="tag">家庭</span>
+            <h3>长夜将明</h3>
+            <p>父亲病重后，三兄妹被迫回到老屋讨论分摊方案。影片用一场餐桌戏铺开亲情与算计，是本期福影院理伦片中讨论度最高的一部。</p>
+            <div class="meta"><span>导演 沈听澜</span><span>118分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn">赞 <span class="count">132</span></button>
+              <button class="mini save-btn">收藏</button>
+              <button class="mini share-btn" data-title="长夜将明">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="婚姻" data-title="第二十二条街 导演 顾映川">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" alt="福影院理伦片《第二十二条街》男主角在黄昏街头的背影">
+          <div class="card-body">
+            <span class="tag">婚姻</span>
+            <h3>第二十二条街</h3>
+            <p>一对中年夫妻在同一栋楼里分居多年，却每天共乘一趟电梯。福影伦理院线片中对婚姻关系最细腻的一次呈现。</p>
+            <div class="meta"><span>导演 顾映川</span><span>104分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn">赞 <span class="count">97</span></button>
+              <button class="mini save-btn">收藏</button>
+              <button class="mini share-btn" data-title="第二十二条街">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="代际" data-title="外婆的时区 导演 林未晞">
+          <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=700&q=70" alt="福影院理伦片《外婆的时区》中祖孙二人在阳台晒衣服的画面">
+          <div class="card-body">
+            <span class="tag">代际</span>
+            <h3>外婆的时区</h3>
+            <p>孙女留学回国后与外婆共住三个月，两代人的时间观念在一个夏天的湿度里缓慢交叠。福影院理影片中少见的慢节奏作品。</p>
+            <div class="meta"><span>导演 林未晞</span><span>96分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn">赞 <span class="count">85</span></button>
+              <button class="mini save-btn">收藏</button>
+              <button class="mini share-btn" data-title="外婆的时区">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="城市" data-title="凌晨四点的桥 导演 郑亦鸣">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="福影院理伦片《凌晨四点的桥》中跨江大桥与晨雾的城市景象">
+          <div class="card-body">
+            <span class="tag">城市</span>
+            <h3>凌晨四点的桥</h3>
+            <p>夜间代驾司机与一名常客在桥边反复相遇，城市的孤独被写进每一次沉默。福影伦理院线片中城市议题的代表作。</p>
+            <div class="meta"><span>导演 郑亦鸣</span><span>112分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn">赞 <span class="count">74</span></button>
+              <button class="mini save-btn">收藏</button>
+              <button class="mini share-btn" data-title="凌晨四点的桥">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家庭" data-title="寄养 导演 贺知秋">
+          <img src="https://images.unsplash.com/photo-1531778272849-d1dd22444c7e?auto=format&fit=crop&w=700&q=70" alt="福影院理伦片《寄养》中农村院落里孩子与老人对视的画面">
+          <div class="card-body">
+            <span class="tag">家庭</span>
+            <h3>寄养</h3>
+            <p>一个被临时寄养的女孩在乡下度过整个寒假，她学会的第一件事是不要把喜欢说出口。</p>
+            <div class="meta"><span>导演 贺知秋</span><span>89分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn">赞 <span class="count">61</span></button>
+              <button class="mini save-btn">收藏</button>
+              <button class="mini share-btn" data-title="寄养">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="婚姻" data-title="两个人的会议纪要 导演 岑雪">
+          <img src="https://images.unsplash.com/photo-1500673922987-e212871fec22?auto=format&fit=crop&w=700&q=70" alt="福影院理伦片《两个人的会议纪要》中夫妻在灯下写字的特写">
+          <div class="card-body">
+            <span class="tag">婚姻</span>
+            <h3>两个人的会议纪要</h3>
+            <p>一对夫妻用会议纪要的方式记录生活争执，直到某一天会议记录里出现了第三个人的名字。</p>
+            <div class="meta"><span>导演 岑雪</span><span>101分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn">赞 <span class="count">53</span></button>
+              <button class="mini save-btn">收藏</button>
+              <button class="mini share-btn" data-title="两个人的会议纪要">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的福影院理影片，试试更换关键词或标签。</p>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">排期</span>
+        <h2>本周放映时间表</h2>
+        <p>以下为福影院理伦片合作影厅的本周排期。每场放映结束后均设有二十分钟映后谈，由策展人带领观众就影片中的伦理困境展开讨论。</p>
+      </div>
+      <table class="schedule">
+        <thead>
+          <tr><th>日期</th><th>影片</th><th>时间</th><th>影厅</th><th>映后谈</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>12月4日</td><td>长夜将明</td><td><time>19:30</time></td><td>三号厅</td><td>有</td></tr>
+          <tr><td>12月5日</td><td>第二十二条街</td><td><time>14:00</time></td><td>一号厅</td><td>有</td></tr>
+          <tr><td>12月6日</td><td>外婆的时区</td><td><time>16:15</time></td><td>二号厅</td><td>有</td></tr>
+          <tr><td>12月7日</td><td>凌晨四点的桥</td><td><time>20:00</time></td><td>三号厅</td><td>无</td></tr>
+          <tr><td>12月8日</td><td>寄养</td><td><time>18:45</time></td><td>一号厅</td><td>有</td></tr>
+          <tr><td>12月9日</td><td>两个人的会议纪要</td><td><time>15:30</time></td><td>二号厅</td><td>有</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">观影指南</span>
+        <h2>怎么看，才不算错过一部好片</h2>
+        <p>福影院理伦片并不鼓励观众“先看结论再进场”。伦理题材的影片往往没有标准答案，它更像一面镜子，照见观众自身的经验与判断。以下是我们建议的三条观影路径。</p>
+        <ul>
+          <li><strong>先看人物，再看冲突：</strong>伦理院线片的张力多来自人物处境，而不是情节反转。留意角色在做出选择前的沉默。</li>
+          <li><strong>把时间交给对话：</strong>许多福影院理影片用长对话推进叙事，建议尽量不看剧透，让台词自己展开。</li>
+          <li><strong>看完不急着评价：</strong>映后二十分钟请先听后说，其他观众的经验往往能补上你没注意到的细节。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="观众在福影院理伦片映后谈中围坐交流的场景">
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观众说</span>
+        <h2>他们如何评价福影伦理院线片</h2>
+        <p>来自普通观众与合作影厅的真实反馈。伦理题材的放映不追求爆满，我们更在意每一场结束后，是否有人在座位上多坐了一会儿。</p>
+      </div>
+      <div class="review-grid">
+        <div class="review">
+          <span class="who">周女士 · 观众</span>
+          <p>看了《长夜将明》的映后谈，第一次发现原来大家在家事上有那么多相似的为难。福影院理伦片的场次安排很贴心，散场后还能继续聊。</p>
+        </div>
+        <div class="review">
+          <span class="who">陈先生 · 影厅合作方</span>
+          <p>合作一年下来，福影伦理院线片的观众粘性非常高。很多人买票不是冲着明星，而是冲着这个片单本身，这很难得。</p>
+        </div>
+        <div class="review">
+          <span class="who">许同学 · 影迷</span>
+          <p>《外婆的时区》在别处很难看到，福影把这个片子放进院线，还配了策展人导赏。福影院理影片的选片眼光值得信任。</p>
+        </div>
+        <div class="review">
+          <span class="who">沈老师 · 高校教师</span>
+          <p>带学生来看了《寄养》，讨论比课堂上热烈得多。福影院理伦片的映后谈不是走过场，而是真正留给观众的。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于福影院理伦片的问答</h2>
+        <p>以下问题来自购票咨询与线上留言，我们整理了高频条目，供你观影前快速了解。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">福影院理伦片的放映场次多久更新一次？</button>
+          <div class="faq-a">排期通常提前一周公布，每周一更新本周与下周的场次。如果遇到影厅临时调整，我们会在放映前一日通过站内公告与短信通知已购票观众。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">伦理题材会不会不适合全家观看？</button>
+          <div class="faq-a">福影院理伦片在选片时已对内容做了分级提示，页面中每部影片都标注了适龄建议。多数作品以家庭、代际和婚姻为主题，适合成年观众共同观看并讨论，未成年人请在家长陪同下选择片目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">映后谈需要额外购票吗？</button>
+          <div class="faq-a">不需要。所有标注“有”映后谈的场次，购票观众均可免费参加，座位先到先得。映后谈由策展人主持，时长约二十分钟，不会延长太久影响散场。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把喜欢的福影院理影片推荐给朋友？</button>
+          <div class="faq-a">你可以在片单中点击“复制链接”把影片页面分享给朋友，或点击“收藏”把影片加入个人片单。收藏状态会保存在本地浏览器中，下次打开页面时仍然可见。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">福影院理伦片是否提供团体包场？</button>
+          <div class="faq-a">提供。满二十人可申请团体场，可指定片目与映后谈主题，适合高校社团、社区活动与企业内部观影。团体包场需提前十天预约，排期以影厅实际空档为准。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">策展笔记</span>
+        <h2>我们为什么一直坚持伦理叙事</h2>
+        <p>在流量与类型片占据主流排片的当下，福影院理伦片仍然把每周固定场次留给伦理题材。不是因为它更高级，而是因为它最需要被一起看。</p>
+      </div>
+      <p>伦理叙事的力量来自“处境感”。观众看到的不是遥远的故事，而是自己家里可能发生的一场争执、一段沉默、一次没有说出口的道歉。福影伦理院线片在选择每一部作品时，都会问三个问题：人物是否可信？冲突是否来自生活本身？影片是否留给观众自己做判断的空间？</p>
+      <p>我们也在尝试把放映做成一种公共讨论。福影院理影片的映后谈没有标准答案，策展人更多时候只负责把问题提出来，剩下的交给观众。有人在散场后继续站在影厅门口聊上半小时，这是我们最愿意看到的结果。如果一部福影伦理院线片能让观众在回家路上重新想起某个人，它的放映就有了意义。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>福影院理伦片</h3>
+      <p style="font-size:.9rem;color:#a9bdd4;margin:0">以伦理题材院线片为核心的放映与策展品牌，关注家庭、婚姻、代际与城市生活中的人性细节。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#intro">关于福影</a></li>
+        <li><a href="#films">片单推荐</a></li>
+        <li><a href="#schedule">放映排期</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>观影服务</h3>
+      <ul>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#films">标签筛选</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与合作</h3>
+      <ul>
+        <li><a href="#schedule">团体包场咨询</a></li>
+        <li><a href="#faq">影厅合作申请</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 福影院理伦片 · 保留所有权利</span>
+    <span>本站片目与场次信息仅供参考，请以影厅现场公告为准。</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+// 移动端导航折叠
+const navToggle = document.getElementById('navToggle');
+const mainNav = document.getElementById('mainNav');
+navToggle.addEventListener('click', () => {
+  const open = mainNav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', String(open));
+});
+mainNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  mainNav.classList.remove('open');
+  navToggle.setAttribute('aria-expanded', 'false');
+}));
+
+// 搜索 + 标签筛选
+const searchInput = document.getElementById('searchInput');
+const grid = document.getElementById('filmGrid');
+const cards = Array.from(grid.querySelectorAll('.card'));
+const chips = Array.from(document.querySelectorAll('.chip'));
+const emptyNote = document.getElementById('emptyNote');
+let activeTag = '全部';
+
+function applyFilter(){
+  const q = searchInput.value.trim().toLowerCase();
+  let visible = 0;
+  cards.forEach(card => {
+    const tag = card.dataset.tag;
+    const title = card.dataset.title.toLowerCase();
+    const text = card.textContent.toLowerCase();
+    const matchTag = activeTag === '全部' || tag === activeTag;
+    const matchQuery = !q || title.includes(q) || text.includes(q);
+    const show = matchTag && matchQuery;
+    card.style.display = show ? '' : 'none';
+    if (show) visible++;
+  });
+  emptyNote.hidden = visible !== 0;
+}
+searchInput.addEventListener('input', applyFilter);
+chips.forEach(chip => chip.addEventListener('click', () => {
+  chips.forEach(c => c.classList.remove('active'));
+  chip.classList.add('active');
+  activeTag = chip.dataset.tag;
+  applyFilter();
+}));
+
+// Toast
+let toastTimer;
+function showToast(msg){
+  const toast = document.getElementById('toast');
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 1800);
+}
+
+// 点赞 / 收藏 / 复制链接
+cards.forEach(card => {
+  const likeBtn = card.querySelector('.like-btn');
+  const saveBtn = card.querySelector('.save-btn');
+  const shareBtn = card.querySelector('.share-btn');
+  const countEl = likeBtn.querySelector('.count');
+
+  likeBtn.addEventListener('click', () => {
+    const liked = likeBtn.classList.toggle('liked');
+    let n = parseInt(countEl.textContent, 10);
+    n = liked ? n + 1 : n - 1;
+    countEl.textContent = n;
+    showToast(liked ? '已点赞《' + shareBtn.dataset.title + '》' : '已取消点赞');
+  });
+
+  saveBtn.addEventListener('click', () => {
+    const saved = saveBtn.classList.toggle('saved');
+    saveBtn.textContent = saved ? '已收藏' : '收藏';
+    showToast(saved ? '已收藏《' + shareBtn.dataset.title + '》' : '已取消收藏');
+  });
+
+  shareBtn.addEventListener('click', () => {
+    const url = location.href.split('#')[0] + '#films';
+    const done = () => showToast('链接已复制，可分享给朋友');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(done);
+    } else {
+      done();
+    }
+  });
+});
+
+// FAQ 展开折叠
+document.querySelectorAll('.faq-item').forEach(item => {
+  const q = item.querySelector('.faq-q');
+  q.addEventListener('click', () => {
+    const open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', String(open));
+  });
+});
+
+// 回到顶部
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', () => {
+  toTop.classList.toggle('show', window.scrollY > 420);
+}, {passive:true});
+toTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "福影院理伦片",
+  "url": "https://www.fuxiang-ethic.cinema/",
+  "description": "福影院理伦片官方站点，专注伦理题材院线片放映、片单策划、观影沙龙与影评解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "福影院理伦片",
+    "description": "以伦理叙事院线放映与影迷交流为核心的放映品牌。"
+  }
+}
+</script>
+</body>
+</html>
